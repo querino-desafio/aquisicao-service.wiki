@@ -1,0 +1,1 @@
+![Detalhamento solução](Modernização do sistema de Pagamentos-Detalhamento solução.drawio.png)
